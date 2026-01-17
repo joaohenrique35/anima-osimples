@@ -1,0 +1,41 @@
+body{
+    animation: gradiente 10s infinite alternate ease-in-out;
+    background: linear-gradient(45deg, pink, red, blue, purple) no-repeat;
+    background-size: 300% 300%;
+    font-family: sans-serif ;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: beige;
+    height: 100vh;
+    font-size: 4em;
+}
+
+@keyframes gradiente {
+
+    /* from{
+        background-position: 0 50%;
+    }
+
+    to{
+        background-position: 100% 50%;
+
+    } */
+
+    0%{
+        background-position: 0 50%;
+    }
+    25%{
+        background-position: 100% 50%;
+    }
+    50%{
+        background-position: 50% 0%;
+    }
+    75%{
+        background-position: 50 50%;
+    }
+    0%{
+        background-position: 100% 100%;
+    }
+    
+}

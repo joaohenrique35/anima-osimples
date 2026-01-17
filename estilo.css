@@ -1,0 +1,42 @@
+body{
+    background-image: url(https://cdn.pixabay.com/photo/2021/01/08/13/38/road-5899921_1280.png);
+    background-size: cover;
+    background-position: top left;
+    overflow: hidden;
+}
+
+img{
+    width: 200px;
+    position: absolute;
+    bottom: 10px;
+    animation-name: move;
+    animation-duration: 5s;
+    animation-timing-function:linear;
+    animation-delay: .3s;
+    /* animation-iteration-count: 5; */
+    /* animation-direction: alternate-reverse; */
+    animation-fill-mode: backwards;
+    animation-play-state: running;
+
+    /* animation: move 1s infinite; */
+}
+
+img:hover{
+    animation-play-state: paused;
+}
+
+@keyframes move {
+   0%{
+        transform: translate(0, 0);
+    }
+
+    /* 50%{
+        transform: translate(100%, 50px);
+    } */
+
+   
+    100%{transform: translate(calc(100vw - 200px), 0);
+
+    }
+    
+}
